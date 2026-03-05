@@ -1,0 +1,23 @@
+{
+  "name": "nhaplieusinhvien",
+  "version": "1.0.0",
+  "description": "MSSV: 22800603377\r Họ tên: Trần Trọng Trí",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TriItMyName/NNPT_Ngay5-3.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TriItMyName/NNPT_Ngay5-3/issues"
+  },
+  "homepage": "https://github.com/TriItMyName/NNPT_Ngay5-3#readme",
+  "dependencies": {
+    "cross": "^1.0.0",
+    "express": "^5.2.1"
+  }
+}
